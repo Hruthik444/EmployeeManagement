@@ -1,7 +1,14 @@
 import Dashboard from "./pages/Dashboard";
+import { useState } from "react";
 
 function App() {
-  return <Dashboard />;
+
+  return (
+    <div>
+      <Dashboard />
+    </div>
+    
+  );
 }
 
 export default App;
